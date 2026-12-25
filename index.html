@@ -1,34 +1,66 @@
 <!doctype html>
-<html lang="de" data-thema="hell">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Alessandro Giacometti</title>
-<meta name="description" content="Alessandro Giacometti, KV-Lernender in der Baubranche. Portfolio als Computer: drei Werkzeuge aus dem Lehrbetrieb zum Ausprobieren, Lebenslauf und Kontakt.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Alessandro Giacometti">
-<meta property="og:description" content="KV-Lernender in der Baubranche. Wo sich ein Handgriff jede Woche wiederholt, baue ich ein Werkzeug dafür.">
 <script>
-/* Das Thema steht vor dem ersten Bild fest (gespeicherte Wahl, sonst das Gerät). src/os/zustand.js setzt es danach noch einmal. */
-(function () {
-  try {
-    var e = JSON.parse(localStorage.getItem('werkhof:einstellungen') || '{}');
-    var t = e && e.thema;
-    if (t !== 'hell' && t !== 'dunkel') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dunkel' : 'hell';
-    document.documentElement.setAttribute('data-thema', t);
-  } catch (x) {}
-})();
+/* Alte Links auf einzelne Werkzeuge (/#app=ablage) führen jetzt auf den PC unter /pc/. */
+if (/^#app=/.test(location.hash)) location.replace('/pc/' + location.hash);
+/* Der Flug läuft nur, wenn Bewegung erwünscht ist und kein Datensparen eingeschaltet ist. Sonst stehen Bilder da. */
+document.documentElement.classList.add('js');
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData) document.documentElement.classList.add('flug');
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233b352f'/%3E%3Cpath d='M16 7l9 9-9 9-9-9z' fill='none' stroke='%23d3a970' stroke-width='2.4'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="/assets/index-CtweQjmc.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/zustand-DODVVnzh.js">
-  <link rel="modulepreload" crossorigin href="/assets/i18n-Bl8ul3WI.js">
-  <link rel="modulepreload" crossorigin href="/assets/dateisystem-oB_GftRi.js">
-  <link rel="modulepreload" crossorigin href="/assets/symbole-C2vW5uaA.js">
-  <link rel="stylesheet" crossorigin href="/assets/index-BWX_9aVh.css">
+<title>Alessandro Giacometti: Ich trage Papierberge ab</title>
+<meta name="description" content="Kaufmann EFZ in Ausbildung. Ich baue Werkzeuge für Abläufe, die im Büro täglich Zeit kosten, und suche ab Sommer 2027 eine Stelle für Automatisierung und KI im Raum Zürich.">
+<link rel="canonical" href="https://alessandro-giacometti-ai.github.io/">
+<link rel="alternate" hreflang="de" href="https://alessandro-giacometti-ai.github.io/"><link rel="alternate" hreflang="en" href="https://alessandro-giacometti-ai.github.io/en/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://alessandro-giacometti-ai.github.io/">
+<meta property="og:title" content="Alessandro Giacometti: Ich trage Papierberge ab"><meta property="og:description" content="Kaufmann EFZ in Ausbildung. Ich baue Werkzeuge für Abläufe, die im Büro täglich Zeit kosten, und suche ab Sommer 2027 eine Stelle für Automatisierung und KI im Raum Zürich.">
+<meta property="og:image" content="https://alessandro-giacometti-ai.github.io/vorschau-de.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Berge aus Papierstapeln über den Wolken, davor eine Person am Pult">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2a1a38">
+<link rel="icon" href="/zeichen.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Alessandro Giacometti","url":"https://alessandro-giacometti-ai.github.io/","sameAs":["https://www.linkedin.com/in/alessandro-giacometti-b97264258","https://github.com/alessandro-giacometti-ai"],"knowsLanguage":["de","it","en","fr"]}</script>
+<link rel="preload" href="/fonts/radio-canada-big-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/haupt-CBWjzC92.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/haupt-CzoybC3c.css">
 </head>
 <body>
-<div id="wurzel"></div>
-<noscript><p style="font:16px sans-serif;padding:24px">Diese Seite ist ein Computer im Browser und braucht JavaScript. Alessandro Giacometti, KV-Lernender: alessandro.giacometti1@gmail.com</p></noscript>
+<a class="sprung" href="#lebenslauf">Zum Lebenslauf springen</a>
+<header class="kopf"><a class="marke" href="#start">Alessandro Giacometti</a>
+  <nav><a href="#lebenslauf">Lebenslauf</a><a href="#kontakt">Kontakt</a><a href="/en/" lang="en" hreflang="en" aria-label="English" data-sprache>EN</a></nav></header>
+<main>
+<section id="start" class="start"><picture><source media="(max-aspect-ratio: 1/1)" srcset="/film/hoch-start.webp"><img src="/film/quer-start.webp" width="1600" height="900" alt="Berge aus Papierstapeln ragen aus einem Wolkenmeer, davor sitzt eine Person an einem Pult" fetchpriority="high"></picture><canvas id="welt" aria-hidden="true"></canvas><div class="text">
+  <p class="gruss" id="gruss" hidden>Hallo <span></span></p>
+  <h1>Ich trage Papierberge ab.</h1>
+  <p>Ich bin Alessandro Giacometti, Kaufmann EFZ in Ausbildung. Ich baue Werkzeuge für die Abläufe, die im Büro täglich Zeit kosten.</p><p class="suche">Ab Sommer 2027 suche ich eine Stelle für Automatisierung und KI im Raum Zürich.</p>
+  <p class="tasten"><button class="knopf" type="button" id="los" hidden>Losfliegen<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a class="knopf leise" href="#ablage">Lieber lesen</a></p>
+</div></section>
+<div id="lesen">
+<article class="szene halt links" id="ablage"><picture><source media="(max-aspect-ratio: 1/1)" srcset="/film/hoch-ablage.webp"><img src="/film/quer-ablage.webp" width="1600" height="900" alt="Der Nachbau der Belegablage auf einem grossen Bildschirm" loading="lazy"></picture><div class="text" data-ort="ablage">
+  <h2>Über 1000 Belege in drei Monaten abgelegt</h2><p>Das Werkzeug liest den QR-Code gescannter Belege, benennt die Datei nach der Auftragsnummer und legt sie im Projektarchiv ab.</p><p class="zustand">Läuft produktiv</p><p class="tasten"><a class="knopf" href="/pc/#app=ablage" data-pc>Nachbau ausprobieren<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div></article>
+<article class="szene halt rechts" id="kapa"><picture><source media="(max-aspect-ratio: 1/1)" srcset="/film/hoch-kapa.webp"><img src="/film/quer-kapa.webp" width="1600" height="900" alt="Der Nachbau der Kapazitätsliste mit farbigen Balken je Tag" loading="lazy"></picture><div class="text" data-ort="kapa">
+  <h2>Die geplante Tonnage, alle fünf Minuten neu im Büro</h2><p>Das Werkzeug holt sie werktags aus dem Lagersystem und schreibt sie in die Kapazitätsliste auf dem Bildschirm. Ist eine Zahl nicht sicher, schreibt es nichts und meldet sich.</p><p class="zustand">Läuft produktiv</p><p class="tasten"><a class="knopf" href="/pc/#app=kapazitaetsliste" data-pc>Nachbau ausprobieren<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div></article>
+<article class="szene halt links" id="preis"><picture><source media="(max-aspect-ratio: 1/1)" srcset="/film/hoch-preis.webp"><img src="/film/quer-preis.webp" width="1600" height="900" alt="Der Nachbau des Werkzeugs für Preisauskünfte" loading="lazy"></picture><div class="text" data-ort="preis">
+  <h2>Aus einer Artikelliste wird eine fertige Offertmail</h2><p>Auf Deutsch, Französisch oder Italienisch und immer im gleichen Aufbau.</p><p class="zustand">Prototyp</p><p class="tasten"><a class="knopf" href="/pc/#app=preisangaben" data-pc>Nachbau ausprobieren<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div></article>
+<section id="ich" class="ich"><img src="/bilder/alessandro.webp" width="720" height="623" alt="Porträt von Alessandro Giacometti" loading="lazy">
+  <div data-ort="ich"><h2>«Wo entsteht der Fehler, den nachher niemand bemerkt?»</h2><p>Diese Frage interessiert mich mehr als der Code. Im Betrieb arbeite ich im Innendienst, im kaufmännischen Büro und in der Buchhaltung.</p></div></section>
+<section id="lebenslauf" class="cv" tabindex="-1" data-ort="lebenslauf"><h2>Lebenslauf</h2>
+  <dl><div><dt>seit 08.2024</dt><dd><strong>Kaufmann EFZ in Ausbildung</strong>Betrieb für Schalung und Gerüst, Raum Zürich. Abschluss im Sommer 2027.</dd></div><div><dt>08.2021 bis 07.2024</dt><dd><strong>Sekundarschule A</strong>Kanton Zürich</dd></div><div><dt>Sprachen</dt><dd>Deutsch und Italienisch sind meine Muttersprachen. Englisch gut, Französisch Grundkenntnisse.</dd></div><div><dt>IT</dt><dd>Excel und Outlook, VBA, Python, KI-Werkzeuge im Arbeitsalltag.</dd></div><div><dt>Verfügbar</dt><dd>Ab Sommer 2027.</dd></div></dl>
+  <p class="tasten"><a class="knopf" href="/dokumente/lebenslauf.pdf" target="_blank" rel="noopener">Lebenslauf als PDF<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></section>
+<div class="zwei"><section id="alltag" data-ort="kaffee"><h2>Was ich im Betrieb mache</h2><dl><div><dt>Innendienst</dt><dd>Aussendienst unterstützen, Projekte erfassen, Angebote erstellen</dd></div><div><dt>Kaufmännisches Büro</dt><dd>Aufträge erfassen, Transporte organisieren</dd></div><div><dt>Buchhaltung</dt><dd>Rechnungen buchen, Zahlungen bearbeiten</dd></div></dl></section>
+<section id="zertifikate" data-ort="zertifikate"><h2>Zertifikate</h2><dl><div><dt>07.02.2024</dt><dd><strong>Attest Tastaturschreiben</strong>Kurs mit 30 Lektionen</dd></div><div><dt>2023</dt><dd><strong>Multicheck</strong>Eignungstest vor der Lehre</dd></div></dl></section></div>
+<section id="mehr" class="mehr">
+  <div id="computer" data-ort="computer"><h2>Mein Computer im Browser</h2><p>Hier laufen alle drei Werkzeuge als Nachbau mit erfundenen Daten.</p><p class="tasten"><a class="knopf" href="/pc/" data-pc>Computer starten<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div>
+  <div data-ort="spiel"><h2>Belade einen Lastwagen</h2><p>Ein kleines Spiel aus dem Büroalltag: Alles muss auf die Ladefläche.</p><p class="tasten"><a class="knopf" href="/pc/#app=spiel" data-pc>Spielen<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div>
+  <div data-ort="lernen"><h2>Nach Feierabend: KI</h2><p>In der Freizeit beschäftige ich mich viel mit neuen Technologien, vor allem mit künstlicher Intelligenz und Werkzeugen wie Claude Code.</p><p class="tasten"><a class="knopf leise" href="https://github.com/alessandro-giacometti-ai" target="_blank" rel="noopener">Mein GitHub<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div>
+  <div data-ort="hantel"><h2>Und sonst: Training</h2><p>Ich trainiere regelmässig im Fitnessstudio.</p></div></section>
+<article class="szene ende" id="ende"><picture><source media="(max-aspect-ratio: 1/1)" srcset="/film/hoch-ende.webp"><img src="/film/quer-ende.webp" width="1600" height="900" alt="Dasselbe Tal ohne Papier: grüne Hänge, ein See, die Person am Pult auf der Wiese" loading="lazy"></picture><div class="text" data-ort="ende">
+  <h2>Und was liegt bei euch herum?</h2><p>Schreib mir, was sich in eurem Büro jede Woche wiederholt. Ich schaue es mir an.</p>
+  <p class="tasten"><a class="knopf" href="mailto:alessandro.giacometti1@gmail.com?subject=Bei%20uns%20wiederholt%20sich%20etwas">Mail schreiben<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="knopf leise" href="#lebenslauf">Lebenslauf</a></p></div></article>
+</div></main>
+<footer id="kontakt" tabindex="-1"><div data-ort="kontakt"><h2>Schreib mir</h2><p class="adresse"><a href="mailto:alessandro.giacometti1@gmail.com?subject=Bei%20uns%20wiederholt%20sich%20etwas">alessandro.giacometti1@gmail.com</a></p><p class="orte"><a href="https://www.linkedin.com/in/alessandro-giacometti-b97264258">LinkedIn</a><a href="https://github.com/alessandro-giacometti-ai">GitHub</a></p></div>
+  <p class="klein">Die Landschaft wird live in deinem Browser gerechnet. Die Daten in den Werkzeugen sind erfunden. Diese Seite zählt keine Besucher. <a href="#start">Nochmals fliegen</a></p></footer>
+<script type="application/json" id="wt">{"unter":"Kaufmann EFZ in Ausbildung. Sucht ab Sommer 2027 eine Stelle für Automatisierung und KI im Raum Zürich.","laden":"Die Welt lädt noch einen Moment","suche":"Was suchst du?","sucheKnopf":"Suchen","nichts":"Das habe ich hier nicht. Frag mich direkt:","zuKontakt":"Kontakt","maus":"Maus bewegen zum Lenken, Taste halten für Schub. Flieg ruhig ins Papier.","finger":"Ziehen zum Lenken, zweiter Finger gibt Schub. Flieg ruhig ins Papier.","flugZu":"Fliege zu","direkt":"Direkt öffnen","weiter":"Weiterfliegen","seite":"Als Seite lesen","schliessen":"Schliessen","zurueck":"Zurück in die Welt","ton":"Ton","schub":"Schub","werkzeuge":"Werkzeuge gefunden","von":"von","stapel":"Stapel abgetragen","versteckt":"Versteckt gefunden","aufraeumen":"Alles aufräumen","aufText":"Alle drei Werkzeuge gefunden. Jetzt kommt das restliche Papier weg.","namen":{"ablage":"Belegablage","kapa":"Kapazitätsliste","preis":"Preisauskunft","ich":"Über mich","kontakt":"Kontakt","lebenslauf":"Lebenslauf","lernen":"KI in der Freizeit","zertifikate":"Zertifikate","spiel":"Lastwagen-Spiel","hantel":"Training","kaffee":"Mein Alltag im Büro","computer":"Mein Computer"},"woerter":{"ablage":"beleg belege qr scan archiv ablage projekt python automatisierung","kapa":"kapazität tonnage lager excel liste vba projekt automatisierung","preis":"preis offerte angebot mail prototyp projekt ki","ich":"person wer foto über mich alessandro","kontakt":"mail e-mail adresse linkedin github schreiben telefon bewerbung","lebenslauf":"cv ausbildung lehre schule sprachen erfahrung pdf kaufmann efz stelle verfügbar","lernen":"ki künstliche intelligenz claude code github freizeit technologie","zertifikate":"zertifikat zeugnis zeugnisse diplom attest multicheck tastaturschreiben noten kurs","spiel":"lkw lastwagen spiel game laden","hantel":"fitness sport training hobby hobbys interessen","kaffee":"kaffee alltag büro innendienst buchhaltung aufgaben betrieb","computer":"computer pc terminal nachbau werkzeuge tor"}}</script>
 </body>
 </html>
