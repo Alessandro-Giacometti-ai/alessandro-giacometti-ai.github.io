@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de" data-thema="hell">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alessandro Giacometti</title>
+<meta name="description" content="Alessandro Giacometti, KV-Lernender in der Baubranche. Portfolio als Computer: drei Werkzeuge aus dem Lehrbetrieb zum Ausprobieren, Lebenslauf und Kontakt.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alessandro Giacometti">
+<meta property="og:description" content="KV-Lernender in der Baubranche. Wo sich ein Handgriff jede Woche wiederholt, baue ich ein Werkzeug dafür.">
+<script>
+/* Das Thema steht vor dem ersten Bild fest (gespeicherte Wahl, sonst das Gerät). src/os/zustand.js setzt es danach noch einmal. */
+(function () {
+  try {
+    var e = JSON.parse(localStorage.getItem('werkhof:einstellungen') || '{}');
+    var t = e && e.thema;
+    if (t !== 'hell' && t !== 'dunkel') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dunkel' : 'hell';
+    document.documentElement.setAttribute('data-thema', t);
+  } catch (x) {}
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233b352f'/%3E%3Cpath d='M16 7l9 9-9 9-9-9z' fill='none' stroke='%23d3a970' stroke-width='2.4'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="/assets/index-CtweQjmc.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/zustand-DODVVnzh.js">
+  <link rel="modulepreload" crossorigin href="/assets/i18n-Bl8ul3WI.js">
+  <link rel="modulepreload" crossorigin href="/assets/dateisystem-oB_GftRi.js">
+  <link rel="modulepreload" crossorigin href="/assets/symbole-C2vW5uaA.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-BWX_9aVh.css">
+</head>
+<body>
+<div id="wurzel"></div>
+<noscript><p style="font:16px sans-serif;padding:24px">Diese Seite ist ein Computer im Browser und braucht JavaScript. Alessandro Giacometti, KV-Lernender: alessandro.giacometti1@gmail.com</p></noscript>
+</body>
+</html>
