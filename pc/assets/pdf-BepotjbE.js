@@ -1,4 +1,4 @@
-import{f as e,n as t,s as n}from"./i18n-Dxc9wF_0.js";import{D as r,E as i,O as a,T as o,a as s,d as c,m as l,p as u}from"./index-BYuXYLLC.js";var d=[.8,.9,1,1.15,1.3,1.5];function f(){let s=(e,n,r=``)=>`<div class="cv-eintrag"><span class="cv-wann">${t(e)}</span><div>${n}${r}</div></div>`;return`
+import{f as e,n as t,s as n}from"./i18n-3tzr70uH.js";import{D as r,E as i,O as a,T as o,a as s,d as c,m as l,p as u}from"./index-Dib6KBIu.js";var d=[.8,.9,1,1.15,1.3,1.5];function f(){let s=(e,n,r=``)=>`<div class="cv-eintrag"><span class="cv-wann">${t(e)}</span><div>${n}${r}</div></div>`;return`
     <article class="cv-blatt" lang="${document.documentElement.lang}">
       <header class="cv-kopf">
         <h1>${t(e(`nutzer.name`))}</h1>
