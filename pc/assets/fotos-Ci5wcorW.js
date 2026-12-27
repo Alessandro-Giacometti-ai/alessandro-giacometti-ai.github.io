@@ -1,4 +1,4 @@
-import{a as e}from"./zustand-h9ETRfGF.js";import{f as t,n}from"./i18n-B4Zhl2rI.js";import{a as r,d as i,h as a,l as o,o as s}from"./index-zUcfjKf7.js";var c=[1,1.5,2,3,4];async function l(l,u){let d=u.datei&&u.datei.typ===`bild`?u.datei:null,f=d?a(o(d.eltern).filter(e=>e.typ===`bild`)):[],p=d?f.findIndex(e=>e.id===d.id):-1,m=0;l.innerHTML=`
+import{a as e}from"./zustand-h9ETRfGF.js";import{f as t,n}from"./i18n-B4Zhl2rI.js";import{a as r,d as i,h as a,l as o,o as s}from"./index-DbxpjGkv.js";var c=[1,1.5,2,3,4];async function l(l,u){let d=u.datei&&u.datei.typ===`bild`?u.datei:null,f=d?a(o(d.eltern).filter(e=>e.typ===`bild`)):[],p=d?f.findIndex(e=>e.id===d.id):-1,m=0;l.innerHTML=`
     <div class="fo-leiste">
       <button type="button" class="fo-zurueck">${r(`zurueck`,18)}</button>
       <button type="button" class="fo-vor">${r(`vor`,18)}</button>
